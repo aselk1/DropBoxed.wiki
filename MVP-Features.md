@@ -24,28 +24,27 @@ Logged in users can add/remove files from folders.
 Logged in users can edit and delete their own folders.
 Only logged in users can access folders/files.
 
-Other Features:
-
-4. File Access
-
-Logged in users can choose who has access to a private file.
-Logged in users can remove users from file access.
-
-4. Folder Access
-
-Logged in users can choose who has access to a private folders.
-Logged in users can remove users from folder access.
-
-
-Bonus Features
-
-5. Comments
+4. Comments
 
 Logged in users can comment on files.
 Logged in users can edit and delete their own comments.
 Only users with access to a file can view/comment on it.
 
-6. Friends
+5. Friends
 
 Logged in users can send a friend request to other users.
 Logged in users can accept or deny friend requests.
+Logged in users can delete friends (edit friends list).
+Logged in users can view friends.
+
+Bonus Features:
+
+6. File Access
+
+Logged in users can choose who has access to a private file.
+Logged in users can remove users from file access.
+
+7. Folder Access
+
+Logged in users can choose who has access to a private folders.
+Logged in users can remove users from folder access.
