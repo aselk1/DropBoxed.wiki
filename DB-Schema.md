@@ -1,9 +1,6 @@
 ![DB Schema](https://github.com/aselk1/DropBoxed/blob/main/DB_Schema.png)
 
 
-
-
-
 Table Users {
   id integer [primary key]
   email varchar [unique]
@@ -16,12 +13,14 @@ Table Files {
   name varchar
   fileUrl varchar [unique]
   user_id int [ref: > Users.id]
+  private boolean
 }
 
 Table Folders {
   id int [primary key]
   name varchar
   user_id int [ref: > Users.id]
+  private boolean
 }
 
 Table Comments {
