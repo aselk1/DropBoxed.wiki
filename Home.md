@@ -3,3 +3,5 @@ Welcome to the DropBoxed wiki!
 
 [DB-Schema](https://github.com/aselk1/DropBoxed/wiki/DB-Schema)
 
+[MVP Features](https://github.com/aselk1/DropBoxed/wiki/MVP-Features)
+
