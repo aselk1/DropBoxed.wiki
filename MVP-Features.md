@@ -37,14 +37,29 @@ Logged in users can accept or deny friend requests.
 Logged in users can delete friends (edit friends list).
 Logged in users can view friends.
 
-Bonus Features:
-
-6. File Access
+4. File Access
 
 Logged in users can choose who has access to a private file.
-Logged in users can remove users from file access.
+Logged in users can remove/edit file access.
+Logged in users can view who has file access.
 
-7. Folder Access
+5. Folder Access
 
 Logged in users can choose who has access to a private folders.
-Logged in users can remove users from folder access.
+Logged in users can remove/edit folder access.
+Logged in users can view who has folder access.
+
+Bonus Features:
+
+6. Comments
+
+Logged in users can comment on files.
+Logged in users can edit and delete their own comments.
+Only users with access to a file can view/comment on it.
+
+7. Friends
+
+Logged in users can send a friend request to other users.
+Logged in users can accept or deny friend requests.
+Logged in users can delete friends (edit friends list).
+Logged in users can view friends.
