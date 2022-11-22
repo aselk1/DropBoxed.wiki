@@ -1,4 +1,4 @@
-![DB Schema](https://github.com/aselk1/DropBoxed/blob/main/DB_Schema.png)
+![DB Schema](https://github.com/aselk1/DropBoxed/blob/main/pics/DB_Schema.png)
 
 
 Table Users {
