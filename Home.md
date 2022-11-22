@@ -7,3 +7,5 @@ Welcome to the DropBoxed wiki!
 
 [User Stories](https://github.com/aselk1/DropBoxed/wiki/User-Stories)
 
+[Wire Frames](https://github.com/aselk1/DropBoxed/wiki/Wire-Frames)
+
