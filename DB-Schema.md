@@ -11,6 +11,7 @@ Table Users {
 Table Files {
   id integer [primary key]
   name varchar
+  desc varchar
   fileUrl varchar [unique]
   user_id int [ref: > Users.id]
   private boolean
